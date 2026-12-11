@@ -1,6 +1,6 @@
 # Rádio em Texto — Campinas
 
-**Demo:** [Abrir Rádio em Texto](https://markuseagle39.github.io/radio-em-texto/)
+**Demo:** [Abrir Rádio em Texto](https://marrudalab.github.io/radio-em-texto/)
 
 Piloto de acessibilidade para acompanhar uma rádio pela leitura de legendas em português.
 
@@ -9,7 +9,7 @@ Piloto de acessibilidade para acompanhar uma rádio pela leitura de legendas em 
 Requer Node.js 20 ou superior. Não há dependências de instalação ou chave de API.
 
 ```sh
-git clone https://github.com/MarkusEagle39/radio-em-texto.git
+git clone https://github.com/marrudalab/radio-em-texto.git
 cd radio-em-texto
 npm run dev
 ```
